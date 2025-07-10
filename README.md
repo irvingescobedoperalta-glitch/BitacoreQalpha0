@@ -1,3 +1,3 @@
 # bitacoreqalpha0
 
-A new Flutter project.
+An app for use as a Journal
