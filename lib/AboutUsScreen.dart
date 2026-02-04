@@ -9,15 +9,12 @@ class AboutUsScreen extends StatelessWidget {
     final List<Map<String, String>> teamMembers = [
       {
         'name': 'Judá Mizraim Pérez Robles',
-        'matricula': '201941746',
       },
       {
         'name': 'Angel David Salas Mendoza',
-        'matricula': '202056170',
       },
       {
         'name': 'Irving Escobedo Peralta',
-        'matricula': '202065995',
       },
     ];
 
